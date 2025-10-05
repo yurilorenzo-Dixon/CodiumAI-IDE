@@ -1,2 +1,6 @@
-# CodiumAI-IDE
-Comments generated from the manually generated comments/best practices in the below code, via code analysis interface.
+# User Management Example
+A simple Python class demonstrating user account management with documentation.
+## Run
+```bash
+python user_management.py
+
